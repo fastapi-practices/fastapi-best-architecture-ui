@@ -29,6 +29,7 @@ export {
   VbenDescriptions,
   VbenDescriptionsItem,
   VbenFullScreen,
+  VbenHelpTooltip,
   VbenIconButton,
   VbenInputPassword,
   VbenLoading,
